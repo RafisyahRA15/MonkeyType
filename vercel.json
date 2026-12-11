@@ -1,5 +1,8 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "buildCommand": "",
+  "outputDirectory": ".",
   "rewrites": [
     {
       "source": "/((?!css/|js/|images/|webfonts/|webfonts-preview/|languages/|layouts/|quotes/|themes/|recaptcha/|cdn-cgi/|manifest\\.json).*)",
